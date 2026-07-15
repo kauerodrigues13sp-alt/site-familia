@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Família - Álbum de Memórias</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="logo">
+            <a href="./index.html">Nossa História</a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#memorias">Livro de Memórias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="secao-home">
+            <div class="boas-vindas">
+                <h1>Bem-vindo ao Nosso Álbum de Memórias</h1>
+                <p class="subtitulo">Um espaço dedicado a guardar nossas histórias, conquistas e o amor que nos une.</p>
+                <div class="decoracao-linha"></div>
+            </div>
+        </section>
+
+        <section id="quem-somos" class="secao-membros">
+            <h2>Nossa Família</h2>
+            <p class="introducao-secao">Cada um de nós trouxe um capítulo essencial para este livro da vida.</p>
+            
+            <div class="grid-membros">
+                <article class="card-membro">
+                    <div class="moldura-foto">
+                        <img src="./imagens/foto-pai.jpg" alt="Foto do meu Pai" onerror="this.src='./imagens/placeholder.jpg'">
+                    </div>
+                    <h3>Pai</h3>
+                    <p class="bio">Uma breve descrição/história sobre o pai aqui.</p>
+                    <blockquote class="agradecimento">"Obrigado por ser nossa rocha e porto seguro."</blockquote>
+                </article>
+
+                <article class="card-membro">
+                    <div class="moldura-foto">
+                        <img src="./imagens/foto-mae.jpg" alt="Foto da minha Mãe" onerror="this.src='./imagens/placeholder.jpg'">
+                    </div>
+                    <h3>Mãe</h3>
+                    <p class="bio">Uma breve descrição/história sobre a mãe aqui.</p>
+                    <blockquote class="agradecimento">"Obrigado pelo amor incondicional e cuidado diário."</blockquote>
+                </article>
+
+                <article class="card-membro">
+                    <div class="moldura-foto">
+                        <img src="./imagens/foto-eu.jpg" alt="Minha Foto" onerror="this.src='./imagens/placeholder.jpg'">
+                    </div>
+                    <h3>Eu</h3>
+                    <p class="bio">Uma breve descrição sobre você, seus gostos e seu papel na família.</p>
+                    <blockquote class="agradecimento">"Agradeço todos os dias por ter nascido neste lar."</blockquote>
+                </article>
+
+                <article class="card-membro">
+                    <div class="moldura-foto">
+                        <img src="./imagens/foto-irmao.jpg" alt="Foto do meu Irmão" onerror="this.src='./imagens/placeholder.jpg'">
+                    </div>
+                    <h3>Irmão</h3>
+                    <p class="bio">Uma breve descrição/história sobre o seu irmão aqui.</p>
+                    <blockquote class="agradecimento">"Obrigado pela parceria e por todas as risadas compartilhadas."</blockquote>
+                </article>
+            </div>
+        </section>
+
+        <section id="memorias" class="secao-memorias">
+            <h2>Nossas Lembranças</h2>
+            <p class="introducao-secao">Momentos inesquecíveis que guardamos no peito.</p>
+            
+            <div class="carrossel-container">
+                <button class="btn-carrossel anterior" id="btn-ant">&#10094;</button>
+                
+                <div class="slide-memorias active">
+                    <img src="./imagens/placeholder.jpg" alt="Memória 1">
+                    <div class="legenda-memoria">
+                        <h3>Nossa Viagem Inesquecível</h3>
+                        <p>Aquele dia incrível em que rimos até a barriga doer e registramos esse momento lindo juntos.</p>
+                    </div>
+                </div>
+
+                <div class="slide-memorias">
+                    <img src="./imagens/placeholder.jpg" alt="Memória 2">
+                    <div class="legenda-memoria">
+                        <h3>Almoço de Domingo</h3>
+                        <p>O tradicional almoço em família onde a comida é boa, mas a conversa e a união são ainda melhores.</p>
+                    </div>
+                </div>
+
+                <div class="slide-memorias">
+                    <img src="./imagens/placeholder.jpg" alt="Memória 3">
+                    <div class="legenda-memoria">
+                        <h3>Nossas Conquistas</h3>
+                        <p>Celebrando cada passo e vitória de cada um de nós. Sempre apoiando uns aos outros!</p>
+                    </div>
+                </div>
+
+                <button class="btn-carrossel proximo" id="btn-prox">&#10095;</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-familiar">
+        <p>Feito com amor por nossa família &copy; 2026</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
